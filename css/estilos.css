@@ -1,0 +1,26 @@
+#reloj {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 60px;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    
+}
+.reloj-contenedor {
+    padding: 25px;
+    justify-content: center;
+    align-items: center;
+    max-width: 350px;
+    margin: 0 auto;
+    margin-top: 10%;
+    background-color: #222222;
+    box-shadow: 0 0 20px #00FF00;
+    border-radius: 10px;
+}
+#fecha{
+    letter-spacing: 10px;
+    font-size: 15px;
+}
+.animar{
+    border: 2px solid yellow;
+}
